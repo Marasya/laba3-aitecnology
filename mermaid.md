@@ -1,6 +1,6 @@
 # Первая диаграмма Mermaid
 
-Простая блок-схема алгоритма.
+
 
 ```mermaid
 flowchart TD
@@ -10,7 +10,7 @@ flowchart TD
 ```markdown
 # Вторая диаграмма Mermaid
 
-Блок-схема с условием и выводом результата.
+
 
 ```mermaid
 flowchart TD
